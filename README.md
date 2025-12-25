@@ -23,7 +23,7 @@ Concepts:
 ▶️ How to Run
 
 Clone the repository
-  git clone CodeAlpha_AIChatbot
+  git clone https://github.com/Evilkiller01/CodeAlpha_AIChatbot
 
 Open the project in any Java IDE (IntelliJ IDEA, Eclipse, VS Code)
 Compile and run:
